@@ -1,0 +1,21 @@
+insert into public.items (name, price, unit, location, stock, photo_url)
+values
+  ('Resin', 40000, 'botol', 'toko', 1, null),
+  ('Katalis', 30000, 'botol', 'toko', 1, null),
+  ('Dempul', 160000, 'kaleng', 'toko', 1, null),
+  ('Talak', 10000, 'kg', 'toko', 1, null),
+  ('Penghapus cat besar', 80000, 'botol', 'toko', 1, null),
+  ('Penghapus cat kecil', 40000, 'botol', 'toko', 1, null),
+  ('Semen mortar dan kiloan', 5000, 'kg', 'toko', 1, null),
+  ('Semen putih', 6000, 'kg', 'toko', 1, null),
+  ('Semen biasa', 68000, 'sak', 'toko', 1, null),
+  ('Paku biasa 2-4 inch', 20000, 'kg', 'toko', 1, null),
+  ('Paku ulin 2-4 inch', 25000, 'kg', 'toko', 1, null),
+  ('Paku 1 1/2 inch biasa', 25000, 'kg', 'toko', 1, null),
+  ('Paku 1 1/2 inch ulin', 28000, 'kg', 'toko', 1, null),
+  ('Paku 1 inch biasa/triplek', 28000, 'kg', 'toko', 1, null),
+  ('Paku 1 inch ulin', 30000, 'kg', 'toko', 1, null),
+  ('Kapur', 20000, 'kg', 'toko', 1, null),
+  ('Amplas', 15000, 'meter', 'toko', 1, null),
+  ('Amplas 2000', 10000, 'lembar', 'toko', 1, null),
+  ('Amplas <2000', 7000, 'lembar', 'toko', 1, null);
